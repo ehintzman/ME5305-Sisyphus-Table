@@ -1,0 +1,3 @@
+../Core/Src/pot.c:15:14:Pot_Init	2
+../Core/Src/pot.c:24:14:Pot_ReadRaw	8
+../Core/Src/pot.c:59:7:Pot_CountsToMm	2
